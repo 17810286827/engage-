@@ -1,0 +1,79 @@
+Event	ID	Name			Wwise Object Path	Notes
+	58094691	V_Attack_L_Reinhardt			\Default Work Unit\V_Attack_L_Reinhardt	
+	325788545	V_Damage_Reinhardt			\Default Work Unit\V_Damage_Reinhardt	
+	343919069	V_Attack_F_Reinhardt			\Default Work Unit\V_Attack_F_Reinhardt	
+	732192327	V_Arena_Name_Reinhardt			\Default Work Unit\V_Arena_Name_Reinhardt	
+	1027536497	V_Engage_Attack_plus_Reinhardt			\Default Work Unit\V_Engage_Attack_plus_Reinhardt	
+	1461392974	V_Emblem_Room_Reinhardt			\Default Work Unit\V_Emblem_Room_Reinhardt	
+	1806560699	V_Pick_ReinhardtPlayable			\Default Work Unit\V_Pick_ReinhardtPlayable	
+	2404263041	V_Critical_Reinhardt			\Default Work Unit\V_Critical_Reinhardt	
+	2496026752	V_Damage_L_Reinhardt			\Default Work Unit\V_Damage_L_Reinhardt	
+	2720459641	V_Arena_Lose_Reinhardt			\Default Work Unit\V_Arena_Lose_Reinhardt	
+	2735251924	V_Die_Reinhardt			\Default Work Unit\V_Die_Reinhardt	
+	3288882764	V_Damage_H_Reinhardt			\Default Work Unit\V_Damage_H_Reinhardt	
+	3649044902	V_Engage_Attack_Reinhardt			\Default Work Unit\V_Engage_Attack_Reinhardt	
+	4082701173	V_Engage_Respond_Reinhardt			\Default Work Unit\V_Engage_Respond_Reinhardt	
+	4110231067	V_LinkEngage_Reinhardt			\Default Work Unit\V_LinkEngage_Reinhardt	
+	4265264159	V_Attack_H_Reinhardt			\Default Work Unit\V_Attack_H_Reinhardt	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	418248564	Engage			\Default Work Unit\Engage	
+	3860506847	UnitHP			\Default Work Unit\UnitHP	
+
+Switch	ID	Name	Switch Group			Notes
+	54442137	Leaf	Engage			
+	83636169	Shez	Engage			
+	351275895	Siglud	Engage			
+	444261920	Senerio	Engage			
+	444705614	Lin	Engage			
+	478702190	Ike	Engage			
+	482188650	Chrom	Engage			
+	637566940	Camilla	Engage			
+	679307644	Reinhardt	Engage			
+	1081269265	Roy	Engage			
+	1358509515	Marth	Engage			
+	1439471852	Celica	Engage			
+	1895469571	Micaiah	Engage			
+	2062155247	Lucina	Engage			
+	2133809136	Veronica	Engage			
+	2205871359	Eirik	Engage			
+	2229553944	Kamui	Engage			
+	2620810992	Tiki	Engage			
+	2682892682	Hector	Engage			
+	3548027041	Lueur1	Engage			
+	3548027042	Lueur2	Engage			
+	3824855851	Byleth	Engage			
+	4080757767	Edelgard	Engage			
+	545371365	Low	UnitHP			
+	1026627430	Middle	UnitHP			
+	2019054538	High_Serious	UnitHP			
+	3550808449	High	UnitHP			
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	86650861	VOICE_Reinhardt_Thunders_Fist_MAP_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_2_4D74E8D8.wem	86650861.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtSelected\VOICE_Reinhardt_Thunders_Fist_MAP_2	
+	165591742	VOICE_Reinhardt_Thunders_Fist_DEAD_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_DEAD_1_A5AFF3EB.wem	165591742.wem	\Actor-Mixer Hierarchy\Default Work Unit\VOICE_Reinhardt_Thunders_Fist_DEAD_1	
+	257231413	VOICE_Reinhardt_Thunders_Sword_STATUS_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Sword_STATUS_2_E709C29A.wem	257231413.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtArena\VOICE_Reinhardt_Thunders_Sword_STATUS_2	
+	268779780	VOICE_Reinhardt_Thunders_Fist_SKILL_4	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_SKILL_4_B202F871.wem	268779780.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtEngageAttack\VOICE_Reinhardt_Thunders_Fist_SKILL_4	
+	299971431	VOICE_Reinhardt_Thunders_Fist_Resplendent_DEAD_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_Resplendent_DEAD_1_3F75BDB9.wem	299971431.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtUnitPicked\VOICE_Reinhardt_Thunders_Fist_Resplendent_DEAD_1	
+	303779550	VOICE_Reinhardt_Thunders_Fist_SKILL_3	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_SKILL_3_07795A7F.wem	303779550.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtCrit\VOICE_Reinhardt_Thunders_Fist_SKILL_3	
+	343300218	VOICE_Reinhardt_Thunders_Fist_MAP_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_2_3F75BDB9.wem	343300218.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtUnitPicked\NormalHealthRandom\VOICE_Reinhardt_Thunders_Fist_MAP_2	
+	353404206	VOICE_Reinhardt_Thunders_Fist_MAP_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_1_3F75BDB9.wem	353404206.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtUnitPicked\NormalHealthRandom\VOICE_Reinhardt_Thunders_Fist_MAP_1	
+	477562263	VOICE_Reinhardt_Thunders_Sword_ATTACK_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Sword_ATTACK_2_3F75BDB9.wem	477562263.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtAttackGrunt\VOICE_Reinhardt_Thunders_Sword_ATTACK_2	
+	505832920	VOICE_Reinhardt_Thunders_Fist_ATTACK_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_ATTACK_1_3F75BDB9.wem	505832920.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtAttackGrunt\VOICE_Reinhardt_Thunders_Fist_ATTACK_1	
+	555576776	VOICE_Reinhardt_Thunders_Fist_MAP_3	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_3_3F75BDB9.wem	555576776.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtUnitPicked\NormalHealthRandom\VOICE_Reinhardt_Thunders_Fist_MAP_3	
+	558136943	VOICE_Reinhardt_Thunders_Sword_ATTACK_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Sword_ATTACK_1_3F75BDB9.wem	558136943.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtAttackGrunt\VOICE_Reinhardt_Thunders_Sword_ATTACK_1	
+	571760710	VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_2_3F75BDB9.wem	571760710.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtHurt\VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_2	
+	636863468	VOICE_Reinhardt_Thrud_Reborn_SKILL_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thrud_Reborn_SKILL_2_027952A0.wem	636863468.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtCrit\VOICE_Reinhardt_Thrud_Reborn_SKILL_2	
+	657656993	VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_1_3F75BDB9.wem	657656993.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtHurt\VOICE_Reinhardt_Thunders_Fist_Resplendent_DAMAGE_1	
+	745902861	VOICE_Reinhardt_Thunders_Fist_MAP_3	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_3_4E74EA6B.wem	745902861.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtSelected\VOICE_Reinhardt_Thunders_Fist_MAP_3	
+	791380303	VOICE_Reinhardt_Thrud_Reborn_SKILL_4	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thrud_Reborn_SKILL_4_CC04C8B0.wem	791380303.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtEngageAttack\VOICE_Reinhardt_Thrud_Reborn_SKILL_4	
+	874380380	VOICE_Reinhardt_Thunders_Sword_STATUS_4	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Sword_STATUS_4_E809C42D.wem	874380380.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtArena\VOICE_Reinhardt_Thunders_Sword_STATUS_4	
+	898761038	VOICE_Reinhardt_Thunders_Fist_DAMAGE_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_DAMAGE_2_3F75BDB9.wem	898761038.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtHurt\VOICE_Reinhardt_Thunders_Fist_DAMAGE_2	
+	911447380	VOICE_Reinhardt_Thrud_Reborn_SKILL_3	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thrud_Reborn_SKILL_3_3F75BDB9.wem	911447380.wem	\Actor-Mixer Hierarchy\Default Work Unit\VOICE_Reinhardt_Thrud_Reborn_SKILL_3	
+	938502414	VOICE_Reinhardt_Thrud_Reborn_STATUS_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thrud_Reborn_STATUS_2_E609C107.wem	938502414.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtArena\VOICE_Reinhardt_Thrud_Reborn_STATUS_2	
+	989065941	VOICE_Reinhardt_Thunders_Fist_MAP_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_MAP_1_5074ED91.wem	989065941.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtSelected\VOICE_Reinhardt_Thunders_Fist_MAP_1	
+	998928619	VOICE_Reinhardt_Thunders_Fist_ATTACK_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_ATTACK_2_3F75BDB9.wem	998928619.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtAttackGrunt\VOICE_Reinhardt_Thunders_Fist_ATTACK_2	
+	1014883097	VOICE_Reinhardt_Thunders_Fist_SKILL_2	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_SKILL_2_047955C6.wem	1014883097.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtCrit\VOICE_Reinhardt_Thunders_Fist_SKILL_2	
+	1028047845	VOICE_Reinhardt_Thunders_Fist_DAMAGE_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_DAMAGE_1_3F75BDB9.wem	1028047845.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtHurt\VOICE_Reinhardt_Thunders_Fist_DAMAGE_1	
+	1040349762	VOICE_Reinhardt_Thunders_Fist_SKILL_1	C:\Users\krids\Dokumendid\WwiseProjects\ReinhardtVoice\.cache\Windows\Voices\Japanese\VOICE_Reinhardt_Thunders_Fist_SKILL_1_05795759.wem	1040349762.wem	\Actor-Mixer Hierarchy\Default Work Unit\ReinhardtCrit\VOICE_Reinhardt_Thunders_Fist_SKILL_1	
+

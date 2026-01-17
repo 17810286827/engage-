@@ -1,0 +1,76 @@
+Event	ID	Name			Wwise Object Path	Notes
+	57251009	V_Die_Shez			\Default Work Unit\V_Die_Shez	
+	114951802	V_Critical_Shez			\Default Work Unit\V_Critical_Shez	
+	483136925	V_Damage_L_Shez			\Default Work Unit\V_Damage_L_Shez	
+	557284880	V_Pick_ShezPlayable			\Default Work Unit\V_Pick_ShezPlayable	
+	1255497344	V_Attack_H_Shez			\Default Work Unit\V_Attack_H_Shez	
+	1427643258	V_Damage_Shez			\Default Work Unit\V_Damage_Shez	
+	1891049002	V_Engage_Attack_plus_Shez			\Default Work Unit\V_Engage_Attack_plus_Shez	
+	2574048699	V_Emblem_Room_Shez			\Default Work Unit\V_Emblem_Room_Shez	
+	2892857107	V_Engage_Attack_Shez			\Default Work Unit\V_Engage_Attack_Shez	
+	3485793878	V_Attack_F_Shez			\Default Work Unit\V_Attack_F_Shez	
+	3489311972	V_Attack_L_Shez			\Default Work Unit\V_Attack_L_Shez	
+	3676584072	V_Arena_Name_Shez			\Default Work Unit\V_Arena_Name_Shez	
+	3840039822	V_Engage_Respond_Shez			\Default Work Unit\V_Engage_Respond_Shez	
+	3956510738	V_Arena_Lose_Shez			\Default Work Unit\V_Arena_Lose_Shez	
+	4287686105	V_Damage_H_Shez			\Default Work Unit\V_Damage_H_Shez	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	418248564	Engage			\Default Work Unit\Engage	
+	3860506847	UnitHP			\Default Work Unit\UnitHP	
+
+Switch	ID	Name	Switch Group			Notes
+	54442137	Leaf	Engage			
+	83636169	Shez	Engage			
+	351275895	Siglud	Engage			
+	444261920	Senerio	Engage			
+	444705614	Lin	Engage			
+	478702190	Ike	Engage			
+	482188650	Chrom	Engage			
+	637566940	Camilla	Engage			
+	679307644	Reinhardt	Engage			
+	1081269265	Roy	Engage			
+	1358509515	Marth	Engage			
+	1439471852	Celica	Engage			
+	1895469571	Micaiah	Engage			
+	2062155247	Lucina	Engage			
+	2133809136	Veronica	Engage			
+	2205871359	Eirik	Engage			
+	2229553944	Kamui	Engage			
+	2620810992	Tiki	Engage			
+	2682892682	Hector	Engage			
+	3548027041	Lueur1	Engage			
+	3548027042	Lueur2	Engage			
+	3824855851	Byleth	Engage			
+	4080757767	Edelgard	Engage			
+	545371365	Low	UnitHP			
+	1026627430	Middle	UnitHP			
+	2019054538	High_Serious	UnitHP			
+	3550808449	High	UnitHP			
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	17173899	VOICE_Shez_Keen_Mercenary_MAP_3	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_MAP_3_3F75BDB9.wem	17173899.wem	\Actor-Mixer Hierarchy\Default Work Unit\UnitPicked\PickedNormalHP\VOICE_Shez_Keen_Mercenary_MAP_3	
+	82013439	VOICE_Shez_Sharpest_Blades_ATTACK_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_ATTACK_1_3F75BDB9.wem	82013439.wem	\Actor-Mixer Hierarchy\Default Work Unit\Attack\VOICE_Shez_Sharpest_Blades_ATTACK_1	
+	143914112	VOICE_Shez_Sharpest_Blades_ATTACK_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_ATTACK_2_3F75BDB9.wem	143914112.wem	\Actor-Mixer Hierarchy\Default Work Unit\Attack\VOICE_Shez_Sharpest_Blades_ATTACK_2	
+	148858664	VOICE_Shez_Arena2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Arena2_942E83AC.wem	148858664.wem	\Actor-Mixer Hierarchy\Default Work Unit\ArenaIntro\VOICE_Shez_Arena2	
+	235721298	VOICE_Shez_Sharpest_Blades_MAP_3	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_MAP_3_F5577E61.wem	235721298.wem	\Actor-Mixer Hierarchy\Default Work Unit\Selected\VOICE_Shez_Sharpest_Blades_MAP_3	
+	241715800	VOICE_Shez_Mercenary_Shine_MAP_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Mercenary_Shine_MAP_1_F3577B3B.wem	241715800.wem	\Actor-Mixer Hierarchy\Default Work Unit\Selected\VOICE_Shez_Mercenary_Shine_MAP_1	
+	338748250	VOICE_Shez_Sharpest_Blades_DAMAGE_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_DAMAGE_2_3F75BDB9.wem	338748250.wem	\Actor-Mixer Hierarchy\Default Work Unit\Hurt\VOICE_Shez_Sharpest_Blades_DAMAGE_2	
+	353288279	VOICE_Shez_Keen_Mercenary_DAMAGE_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_DAMAGE_2_3F75BDB9.wem	353288279.wem	\Actor-Mixer Hierarchy\Default Work Unit\Hurt\VOICE_Shez_Keen_Mercenary_DAMAGE_2	
+	419282840	VOICE_Shez_Sharpest_Blades_SKILL_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_SKILL_1_BEEB53B0.wem	419282840.wem	\Actor-Mixer Hierarchy\Default Work Unit\EngageAttack\VOICE_Shez_Sharpest_Blades_SKILL_1	
+	475894148	VOICE_Shez_Keen_Mercenary_SKILL_3	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_SKILL_3_BFEB5543.wem	475894148.wem	\Actor-Mixer Hierarchy\Default Work Unit\Crit\VOICE_Shez_Keen_Mercenary_SKILL_3	
+	506574302	VOICE_Shez_Arena1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Arena1_972E8865.wem	506574302.wem	\Actor-Mixer Hierarchy\Default Work Unit\ArenaIntro\VOICE_Shez_Arena1	
+	579168346	VOICE_Shez_DefeatArena	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_DefeatArena_627FADB8.wem	579168346.wem	\Actor-Mixer Hierarchy\Default Work Unit\VOICE_Shez_DefeatArena	
+	608412604	VOICE_Shez_Sharpest_Blades_SKILL_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_SKILL_2_C5EB5EB5.wem	608412604.wem	\Actor-Mixer Hierarchy\Default Work Unit\Crit\VOICE_Shez_Sharpest_Blades_SKILL_2	
+	620124972	VOICE_Shez_Defeat	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Defeat_657FB271.wem	620124972.wem	\Actor-Mixer Hierarchy\Default Work Unit\VOICE_Shez_Defeat	
+	717586533	VOICE_Shez_Keen_Mercenary_DAMAGE_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_DAMAGE_1_3F75BDB9.wem	717586533.wem	\Actor-Mixer Hierarchy\Default Work Unit\Hurt\VOICE_Shez_Keen_Mercenary_DAMAGE_1	
+	824426608	VOICE_Shez_LowHPPick	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_LowHPPick_3F75BDB9.wem	824426608.wem	\Actor-Mixer Hierarchy\Default Work Unit\UnitPicked\VOICE_Shez_LowHPPick	
+	829654742	VOICE_Shez_Keen_Mercenary_MAP_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_MAP_1_3F75BDB9.wem	829654742.wem	\Actor-Mixer Hierarchy\Default Work Unit\UnitPicked\PickedNormalHP\VOICE_Shez_Keen_Mercenary_MAP_1	
+	866044489	VOICE_Shez_Keen_Mercenary_ATTACK_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_ATTACK_1_3F75BDB9.wem	866044489.wem	\Actor-Mixer Hierarchy\Default Work Unit\Attack\VOICE_Shez_Keen_Mercenary_ATTACK_1	
+	877605048	VOICE_Shez_Keen_Mercenary_MAP_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_MAP_2_3F75BDB9.wem	877605048.wem	\Actor-Mixer Hierarchy\Default Work Unit\UnitPicked\PickedNormalHP\VOICE_Shez_Keen_Mercenary_MAP_2	
+	899169945	VOICE_Shez_Keen_Mercenary_SKILL_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_SKILL_1_C0EB56D6.wem	899169945.wem	\Actor-Mixer Hierarchy\Default Work Unit\EngageAttack\VOICE_Shez_Keen_Mercenary_SKILL_1	
+	917986601	VOICE_Shez_Keen_Mercenary_SKILL_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_SKILL_2_AFC464E3.wem	917986601.wem	\Actor-Mixer Hierarchy\Default Work Unit\EngageAttack\VOICE_Shez_Keen_Mercenary_SKILL_2	
+	966925491	VOICE_Shez_Mercenary_Shine_MAP_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Mercenary_Shine_MAP_2_F4577CCE.wem	966925491.wem	\Actor-Mixer Hierarchy\Default Work Unit\Selected\VOICE_Shez_Mercenary_Shine_MAP_2	
+	984458865	VOICE_Shez_Sharpest_Blades_DAMAGE_1	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Sharpest_Blades_DAMAGE_1_3F75BDB9.wem	984458865.wem	\Actor-Mixer Hierarchy\Default Work Unit\Hurt\VOICE_Shez_Sharpest_Blades_DAMAGE_1	
+	1004683831	VOICE_Shez_Keen_Mercenary_ATTACK_2	C:\Users\krids\Dokumendid\WwiseProjects\ShezVoice\.cache\Windows\Voices\English\VOICE_Shez_Keen_Mercenary_ATTACK_2_3F75BDB9.wem	1004683831.wem	\Actor-Mixer Hierarchy\Default Work Unit\Attack\VOICE_Shez_Keen_Mercenary_ATTACK_2	
+

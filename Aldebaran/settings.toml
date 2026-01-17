@@ -1,0 +1,15 @@
+growth_mode = "fixed"
+random_recruitment = false
+free_deployment = false
+autoscale_enemies = false
+magic_durability = false
+class_weapon_lock = false
+class_cert_lock = false
+random_route = false
+auto_quest_complete = false
+cutscene_remover = false
+better_gardening = false
+good_lecture_answers = false
+seminar_motivation = 50
+seminar_wexp_factor = 1
+rest_motivation = 50

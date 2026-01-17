@@ -1,0 +1,9 @@
+@nsobid-8C08B9719E085F91847B5E0F935D9488
+# Fire Emblem Engage [v2.0.0] - SkillPoint1x
+
+@flag print_values
+@flag offset_shift 0x100
+
+// Skill Point 1x for all
+@enabled
+01A39FE4 E00300AA

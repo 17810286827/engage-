@@ -1,0 +1,37 @@
+Event	ID	Name			Wwise Object Path	Notes
+	659629099	V_Win_After12_MightyBride			\Default Work Unit\V_Win_After12_MightyBride	
+	1028035279	V_Win_Engage_MightyBride			\Default Work Unit\V_Win_Engage_MightyBride	
+	1361422386	V_Arena_Name_MightyBride			\Default Work Unit\V_Arena_Name_MightyBride	
+	2491783845	V_Engage_Active_MightyBride			\Default Work Unit\V_Engage_Active_MightyBride	
+	3344699020	V_Critical_MightyBride			\Default Work Unit\V_Critical_MightyBride	
+	3386827092	V_Pick_MightyBride			\Default Work Unit\V_Pick_MightyBride	
+	3693500489	V_Win_MightyBride			\Default Work Unit\V_Win_MightyBride	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3860506847	UnitHP			\Default Work Unit\UnitHP	
+
+Switch	ID	Name	Switch Group			Notes
+	545371365	Low	UnitHP			
+	1026627430	Middle	UnitHP			
+	2019054538	High_Serious	UnitHP			
+	3550808449	High	UnitHP			
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	123302645	V_Pick_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_1_3CB9140A.wem	123302645.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_High_Health\V_Pick_1	
+	155585488	Engage_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Engage_1_02C7446D.wem	155585488.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Engage_Active_Lapis_Container\Engage_1	
+	164659176	V_Original_01	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\English\V_Original_C9EC96D8.wem	164659176.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Win_Lapis_Container\V_Original_01	
+	199272264	V_Pick_Low_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_Low_1_3CB9140A.wem	199272264.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_Low_Health\V_Pick_Low_1	
+	247823298	V_Pick_4	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_4_5842682E.wem	247823298.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_High_Health\V_Pick_4	
+	330933203	V_Pick_3	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_3_3CB9140A.wem	330933203.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_High_Health\V_Pick_3	
+	374708839	Win_2	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Win_2_2BF67C7F.wem	374708839.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Win_Lapis_Container\Win_2	
+	521031244	Engage_2	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Engage_2_4F7C8B3B.wem	521031244.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Engage_Active_Lapis_Container\Engage_2	
+	735986542	Crit_2	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Crit_2_313B79C3.wem	735986542.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Critical_Lapis_Container\Crit_2	
+	766357733	V_Pick_Medium_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_Medium_1_3CB9140A.wem	766357733.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_Medium_Health\V_Pick_Medium_1	
+	786792262	Arena_2	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Arena_2_05F0BC2D.wem	786792262.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Arena_Name_Lapis_Container\Arena_2	
+	789148745	Win_3	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Win_3_E3347737.wem	789148745.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Win_Lapis_Container\Win_3	
+	795215129	Crit_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Crit_1_323B7B56.wem	795215129.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Critical_Lapis_Container\Crit_1	
+	830186462	V_Original copy	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\English\V_Original copy_BFECA7F2.wem	830186462.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Critical_Lapis_Container\V_Original copy	
+	930462589	V_Pick_2	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\V_Pick_2_3CB9140A.wem	930462589.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Pick_Switch_Container\Random_High_Health\V_Pick_2	
+	992089193	Win_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Win_1_E5347A5D.wem	992089193.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Win_Lapis_Container\Win_1	
+	1048910108	Arena_1	Y:\workspace\wwise_for_lapis\VoicelineExperiments\.cache\Windows\Voices\Japanese\Arena_1_DA69D708.wem	1048910108.wem	\Actor-Mixer Hierarchy\Default Work Unit\V_Arena_Name_Lapis_Container\Arena_1	
+

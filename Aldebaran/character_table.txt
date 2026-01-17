@@ -1,0 +1,17 @@
+* Things to perform on characters at end of MapID
+* If CharID does not exists in the save, no action will be performed.
+* MapID is the order of maps in fixed_scenario:
+ * Main Story maps being 0-37, Paralogues: 38-60, 93, 94, 97 and CS: 85-92
+* Route: 0, 1, 2, 3 (SS, AM, VW, CF), 4 - Prologue, 5 - Cindered Shadows
+* List of Status and value:
+* 0 - Unrecruits CharID (no value needed)
+* 1 - Recruits CharID  (no value needed
+* 2 - Marks CharID as Unavailable  (no value needed)
+* 3 - Marks CharID as Available  (no value needed)
+* 4 - unused for now
+* 5 - Re-classes CharID into ClassID (Valid ClassID < 60, 84, 85, 86, 87 and 91)
+* 6 - Grants CharID with Ability (Cannot be 240 or 255)
+* 7 - Grants CharID with Combat Art
+* 8 - Grants CharID with Item. (Weapons: +10 to the Index (Aymr is 92 not 82), Equips are 600-649, Items are 1000-1199)
+* 9 - Grants CharID with Battalion. (BattalionID < 200)
+CharID	MapID	Route	Status	Value
